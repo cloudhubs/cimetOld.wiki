@@ -26,7 +26,8 @@
 
 **Tool Concept:**
 
-![MicroserviceFlow](https://github.com/cloudhubs/prophet-evolution/assets/35247613/b5da6f28-986f-4142-80a7-00f94f0e68f5)
+![Architecture](https://github.com/cloudhubs/prophet-evolution/assets/35247613/c3676ab6-7b5d-47e7-a30c-c42448259f4a)
+
 
 
 ## Prerequisites
