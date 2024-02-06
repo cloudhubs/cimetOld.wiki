@@ -1,5 +1,3 @@
-# Developer Documentation
-
 ## Tool Introduction
 
 > An introduction to the tool, outlining it’s intended purpose, and the problem it aims to solve
