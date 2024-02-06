@@ -18,7 +18,7 @@
 - Microservices oftentimes depend on one another via programmatic calls from one service to another. More often than not changing one microservice  will result in cascading effects on dependents.
     
     
-![MicroserviceFlow](https://github.com/cloudhubs/prophet-evolution/assets/35247613/b49b0f75-f7d3-4ee6-b692-1a45c92cacb4)
+![MicroserviceFlow](https://github.com/cloudhubs/prophet-evolution/assets/35247613/b49b0f75-f7d3-4ee6-b692-1a45c92cacb4){ width="800" height="600" style="display: block; margin: 0 auto" }
 
     
 
